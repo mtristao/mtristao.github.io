@@ -311,6 +311,9 @@ li strong { color: var(--color-ink); font-weight: 700; }
 .case-media-note h3 { margin: 0 0 .5rem; font: 700 .75rem/1.4 var(--font-mono); letter-spacing: .07em; text-transform: uppercase; }
 .case-media-note p { margin: 0; color: var(--color-muted); font-size: .88rem; }
 .case-video-trigger { position: relative; display: flex; min-height: 15rem; align-items: flex-end; justify-content: space-between; gap: 1rem; padding: 1.5rem; border: 0; background-color: #171717; background-image: linear-gradient(90deg, rgba(0,0,0,.78), rgba(0,0,0,.12)), url('media/big-game-bbb-cover.jpg'); background-size: cover; background-position: center; color: #fff; font: inherit; text-align: left; cursor: pointer; }
+#case-globo-sports-hub .case-video-trigger { background-image: linear-gradient(90deg, rgba(0,0,0,.78), rgba(0,0,0,.12)), url('media/globo-sports-hub-video-cover.jpg'); }
+#case-globo-sports-hub .case-visuals { grid-template-columns: minmax(0,3.6fr) minmax(0,1fr); }
+@media(max-width:760px) { #case-globo-sports-hub .case-visuals { grid-template-columns: 1fr; } #case-globo-sports-hub .case-visual-onboarding { max-width: 280px; } }
 .case-video-trigger::before { content: ""; position: absolute; inset: 1rem; border: 1px solid rgba(255,255,255,.22); pointer-events: none; }
 .case-video-trigger:hover { background: #292929; }
 .case-video-trigger:focus-visible { outline: 2px solid var(--color-red-text); outline-offset: 4px; }
@@ -606,7 +609,7 @@ section{padding:clamp(4.5rem,8vw,8rem) 0}section h2{max-width:12ch;font-size:cla
 <!-- Big Game BBB case moved to Selected Work; original content preserved. -->
         </article>
 
-<article class="experience-item">
+<article class="experience-item" id="experience-globo-esporte">
             <div class="experience-heading">
                 <h3>Group Product Manager | GloboEsporte and Cartola | Growth, Monetization | B2C</h3>
                 <p class="job-title">November 2013 – December 2020</p>
@@ -633,6 +636,7 @@ section{padding:clamp(4.5rem,8vw,8rem) 0}section h2{max-width:12ch;font-size:cla
                 </ul>
                 
                 <p class="experience-skills"><strong>Skills:</strong> Product Strategy, Growth, Monetization, Go-to-Market, A/B Testing, Retention, Churn, Conversion, UX, B2C, Freemium, Upsell, Mobile Product, Squads, AdTech, Product Analytics, Scrum, Kanban</p>
+            <p class="related-case-link"><a href="#case-globo-sports-hub">View selected case <span aria-hidden="true">↗</span></a></p>
             </div>
         </article>
 <article class="experience-item">
@@ -926,6 +930,119 @@ section{padding:clamp(4.5rem,8vw,8rem) 0}section h2{max-width:12ch;font-size:cla
         </button>
     </div>
 </section></article>
+  <article class="selected-work-entry" id="case-globo-sports-hub"><div class="selected-work-meta"><span>03</span><span>GRUPO GLOBO</span><a href="#experience-globo-esporte">Related experience ↗</a></div><section class="ai-hub-case" aria-label="Selected Product Case: Sports Hub Globo">
+                    <p class="case-kicker">SELECTED PRODUCT CASE · SPORTS HUB GLOBO</p>
+                    <h3 class="case-title">Sports Hub Globo: o fã no centro da nova janela digital</h3>
+                    <p class="case-deck">Uma visão de produto para monetizar direitos esportivos no digital, conectando clubes, ligas, anunciantes e parceiros comerciais ao principal ativo da Globo: o fã.</p>
+                    <div class="case-flow" aria-label="Strategic building blocks">
+                        <div class="case-flow-step"><strong>01 · Media ecosystem</strong><span>Portfólio de plataformas e canais de maior alcance do país.</span></div>
+                        <div class="case-flow-step"><strong>02 · Sports fans</strong><span>A base de fãs como acesso direto ao mercado.</span></div>
+                        <div class="case-flow-step"><strong>03 · Futebol nacional</strong><span>O ativo que constrói e mantém a base de fãs.</span></div>
+                        <div class="case-flow-step"><strong>04 · Customer knowledge</strong><span>Big data para personalizar a experiência e a oferta.</span></div>
+                    </div>
+                    <div class="case-visuals" aria-label="Sports Hub Globo concept and prototype">
+                        <figure class="case-visual case-visual-wide">
+                            <img src="media/globo-sports-hub-pro-cover.jpg" width="1500" height="844" alt="Frame do vídeo conceito PRO: Enhanced Experience, Watch, Read, Play, Shop" loading="lazy">
+                            <figcaption>Vídeo conceito: Watch · Read · Play · Shop em um só lugar · Concept video</figcaption>
+                        </figure>
+                        <figure class="case-visual case-visual-onboarding">
+                            <img src="media/globo-sports-hub-stories-first.jpg" width="360" height="740" alt="Protótipo mobile Stories First com jogo ao vivo em destaque, placar e ações rápidas" loading="lazy">
+                            <figcaption>Protótipo Stories First · Stories First prototype</figcaption>
+                        </figure>
+                    </div>
+                    <div class="case-copy">
+                        <div class="case-copy-column" lang="pt-BR">
+                            <p class="case-language">PT-BR</p>
+                            <h4>Contexto e oportunidade</h4>
+                            <p>Os direitos esportivos sempre foram explorados em duas janelas: TV aberta e TV fechada. Em 2018, uma terceira janela, a digital pura, começava a se consolidar no mercado brasileiro.</p>
+                            <p>Essa nova janela trazia três movimentos: a entrada de novos concorrentes, a desintermediação, com detentores de direitos buscando acesso direto ao consumidor, e a assimetria de direitos entre plataformas.</p>
+                            <p>Nesse cenário, ter os direitos passava a ser condição necessária, mas não suficiente. O valor migrava para quem tivesse a relação direta com o fã.</p>
+                            <h4>Visão de produto</h4>
+                            <p>Criar uma plataforma que conectasse clubes, ligas, mercado publicitário e parceiros comerciais ao principal ativo da Globo: o fã. Uma solução de venda de direitos esportivos que maximizasse o potencial do mercado brasileiro.</p>
+                            <p>Para o usuário, o Sports Hub seria o destino top of mind para acompanhar times e esportes favoritos, seguir cada momento dos eventos, jogar Cartola e consumir conteúdos e serviços.</p>
+                            <h4>Estratégia: Membership + Ads</h4>
+                            <p><strong>Membership — Relação direta.</strong> Assinaturas com múltiplos bundles e passes, além da venda de eventos avulsos direct-to-consumer: Full Pass, Team Pass e On-demand Ticket.</p>
+                            <p><strong>Ads — Publicidade como conteúdo.</strong> Formatos publicitários content-driven e data-driven, apoiados pelo conhecimento sobre o comportamento de cada fã.</p>
+                            <h4>Principais decisões de produto</h4>
+                            <ul>
+                                <li><strong>Upgrading the user:</strong> o produto deveria tornar o usuário um torcedor mais bem informado. A pergunta norteadora era: como esse fã ficou melhor desde que começou a usar o Hub?</li>
+                                <li><strong>My Hub:</strong> uma experiência individualizada para cada usuário, powered by big data.</li>
+                                <li><strong>The best soccer destination:</strong> a solução mais completa sobre futebol, em experiência, cobertura e conteúdo.</li>
+                                <li><strong>Experiência integrada:</strong> assistir, ler, jogar e comprar no mesmo lugar, com escolha de narração, Cartola integrado à partida e commerce a partir do conteúdo.</li>
+                                <li><strong>O que o produto não é:</strong> nem uma "Netflix dos esportes", nem um produto só de vídeo, nem um produto só para especialistas, nem uma rede social esportiva.</li>
+                            </ul>
+                            <h4>Prototipação e design approach</h4>
+                            <p>Para tornar a visão tangível, produzimos um vídeo conceito e protótipos com agências parceiras. Na ideação, testamos duas abordagens de navegação:</p>
+                            <ol>
+                                <li><strong>Stories First:</strong> experiência imersiva e vertical, com o jogo ao vivo em destaque, placar, contexto da partida e ações rápidas.</li>
+                                <li><strong>Feed First:</strong> experiência orientada a um feed personalizado de conteúdos e eventos.</li>
+                            </ol>
+                            <p>Os protótipos passaram por design reviews semanais e testes de usabilidade no UX Lab da Globo.</p>
+                            <h4>Planejamento e redução de risco</h4>
+                            <p>Depois da avaliação dos protótipos, montamos um story map e definimos um corte focado nos pontos de maior complexidade e incerteza. A partir dele, propusemos uma P.O.C. para medir impacto e investimento antes de escalar o desenvolvimento.</p>
+                            <h4>Minha atuação</h4>
+                            <p>Fiz parte do núcleo que estruturou a visão de produto, transformando a ameaça de uma nova janela de distribuição em uma proposta de experiência e de modelo de negócio, e que conduziu o alinhamento com os executivos da empresa.</p>
+                            <p>Participei da seleção e do briefing das agências parceiras e atuei nas entrevistas com stakeholders das áreas de direitos, redação, comercial e plataformas, além dos design reviews semanais e dos testes no UX Lab.</p>
+                            <p>Na etapa de planejamento, contribuí para definir o corte do story map e a abordagem de P.O.C. que orientou a decisão de investimento.</p>
+                            <h4>Aprendizado</h4>
+                            <p>Direito não é produto. Com a desintermediação, o valor migra para quem tem a relação direta com o fã.</p>
+                            <p>Tornar a visão tangível acelera decisões: o vídeo conceito alinhou executivos e parceiros mais rápido do que qualquer apresentação. E cortar o escopo pelo risco, não pelo volume, transformou a P.O.C. em uma ferramenta de decisão de investimento.</p>
+                        </div>
+                        <div class="case-copy-column" lang="en">
+                            <p class="case-language">EN</p>
+                            <h4>Context and opportunity</h4>
+                            <p>Sports rights had always been monetized through two windows: free-to-air TV and pay TV. In 2018, a third window, pure digital, was emerging in the Brazilian market.</p>
+                            <p>This new window brought three shifts: new competitors, disintermediation, with rights holders seeking direct access to consumers, and rights asymmetry across platforms.</p>
+                            <p>In this scenario, owning the rights became necessary but not sufficient. Value was moving to whoever owned the direct relationship with the fan.</p>
+                            <h4>Product vision</h4>
+                            <p>Create a platform connecting clubs, leagues, advertisers, and commercial partners to Globo's main asset: the fan. A sports rights solution designed to maximize the potential of the Brazilian market.</p>
+                            <p>For users, the Sports Hub would be the top-of-mind destination to keep up with their teams and favorite sports, follow every moment of live events, play Cartola, and consume content and services.</p>
+                            <h4>Strategy: Membership + Ads</h4>
+                            <p><strong>Membership — Direct relationship.</strong> Subscriptions with multiple bundles and passes, plus direct-to-consumer sales of individual events: Full Pass, Team Pass, and On-demand Ticket.</p>
+                            <p><strong>Ads — Advertising as content.</strong> Content-driven and data-driven ad formats, powered by insights into each fan's behavior.</p>
+                            <h4>Key product decisions</h4>
+                            <ul>
+                                <li><strong>Upgrading the user:</strong> the product should make users better-informed fans. The guiding question was: how has this fan become better since they started using the Hub?</li>
+                                <li><strong>My Hub:</strong> an individualized experience for each user, powered by big data.</li>
+                                <li><strong>The best soccer destination:</strong> the most complete soccer solution in experience, coverage, and content.</li>
+                                <li><strong>Integrated experience:</strong> watch, read, play, and shop in one place, with a choice of commentators, Cartola integrated into the match, and commerce from content.</li>
+                                <li><strong>What the product is not:</strong> not a "Netflix of sports", not a video-only product, not a product for experts only, and not a sports social network.</li>
+                            </ul>
+                            <h4>Prototyping and design approach</h4>
+                            <p>To make the vision tangible, we produced a concept video and prototypes with partner agencies. During ideation, we tested two navigation approaches:</p>
+                            <ol>
+                                <li><strong>Stories First:</strong> an immersive, vertical experience featuring the live match, score, match context, and quick actions.</li>
+                                <li><strong>Feed First:</strong> an experience built around a personalized feed of content and events.</li>
+                            </ol>
+                            <p>The prototypes went through weekly design reviews and usability testing at Globo's UX Lab.</p>
+                            <h4>Planning and de-risking</h4>
+                            <p>After evaluating the prototypes, we built a story map and defined a slice focused on the areas of highest complexity and uncertainty. Based on it, we proposed a P.O.C. to measure impact and investment before scaling development.</p>
+                            <h4>My contribution</h4>
+                            <p>I was part of the core team that shaped the product vision, turning the threat of a new distribution window into a product experience and business model proposal, and that led alignment with the company's executives.</p>
+                            <p>I took part in selecting and briefing partner agencies and worked on the stakeholder interviews across rights, newsroom, sales, and platforms, as well as the weekly design reviews and UX Lab tests.</p>
+                            <p>In the planning phase, I helped define the story map slice and the P.O.C. approach that guided the investment decision.</p>
+                            <h4>Learning</h4>
+                            <p>Rights are not a product. With disintermediation, value moves to whoever owns the direct relationship with the fan.</p>
+                            <p>Making the vision tangible speeds up decisions: the concept video aligned executives and partners faster than any presentation. And slicing scope by risk, not by volume, turned the P.O.C. into an investment decision tool.</p>
+                        </div>
+                    </div>
+                    <div class="case-metrics" aria-label="Sports Hub Globo strategic context">
+                        <div class="case-metric"><span class="case-metric-value">3ª</span><span class="case-metric-label">Janela de distribuição / Distribution window</span></div>
+                        <div class="case-metric"><span class="case-metric-value">3.000h</span><span class="case-metric-label">Esportes ao vivo no conceito / Live sports in concept</span></div>
+                        <div class="case-metric"><span class="case-metric-value">2</span><span class="case-metric-label">Abordagens prototipadas / Prototyped approaches</span></div>
+                    </div>
+                    <div class="case-media">
+                        <div class="case-media-note">
+                            <h4>Videocase · Sports Hub</h4>
+                            <p>Assista ao vídeo conceito usado para apresentar a visão aos executivos. O vídeo abre em uma janela ampliada, sem sair da página.</p>
+                        </div>
+                        <button class="case-video-trigger" type="button" data-open-sportshub-video aria-haspopup="dialog" aria-controls="sportshub-video-dialog">
+                            <span><span class="case-video-title">Sports Hub Globo</span><span class="case-video-meta">Concept video · 01:10 · HD 720p</span></span>
+                            <span class="case-play" aria-hidden="true">▶</span>
+                        </button>
+                    </div>
+                    <p class="case-note">The 3,000 hours figure refers to the product concept presented in the video, not to a delivered result.</p>
+                </section></article>
  </div>
 </section>
     <section id="education">
@@ -1129,6 +1246,31 @@ section{padding:clamp(4.5rem,8vw,8rem) 0}section h2{max-width:12ch;font-size:cla
 </footer>
     </div>
 
+<dialog class="case-video-dialog" id="sportshub-video-dialog" aria-label="Sports Hub Globo concept video">
+    <div class="case-dialog-header">
+        <p>Sports Hub Globo · Concept video</p>
+        <button class="case-dialog-close" type="button" data-close-sportshub-video aria-label="Close video">Close ✕</button>
+    </div>
+    <video class="case-video" id="sportshub-video" controls preload="none" poster="media/globo-sports-hub-pro-cover.jpg">
+        <source src="media/globo-sports-hub-pro-720p.mp4" type="video/mp4">
+        Your browser does not support HTML video.
+    </video>
+</dialog>
+<script>
+(() => {
+    const dialog = document.getElementById('sportshub-video-dialog');
+    const video = document.getElementById('sportshub-video');
+    const openButton = document.querySelector('[data-open-sportshub-video]');
+    const closeButton = document.querySelector('[data-close-sportshub-video]');
+    if (!dialog || !video || !openButton || !closeButton) return;
+    openButton.addEventListener('click', () => { dialog.showModal(); video.play().catch(() => {}); });
+    const closeDialog = () => { video.pause(); video.currentTime = 0; dialog.close(); };
+    closeButton.addEventListener('click', closeDialog);
+    dialog.addEventListener('click', event => { if (event.target === dialog) closeDialog(); });
+    dialog.addEventListener('close', () => { video.pause(); openButton.focus(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape' && dialog.open) closeDialog(); });
+})();
+</script>
 <dialog class="case-video-dialog" id="bbb-video-dialog" aria-label="Big Game BBB videocase">
     <div class="case-dialog-header">
         <p>Big Game BBB · Videocase</p>
