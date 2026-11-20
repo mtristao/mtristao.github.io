@@ -366,6 +366,9 @@ li strong { color: var(--color-ink); font-weight: 700; }
 .ai-hub-case .case-visual img { display:block; width:100%; height:auto; border:1px solid var(--color-gray); }
 .ai-hub-case .case-visual figcaption { margin-top:.5rem; color:var(--color-muted); font-size:.72rem; line-height:1.45; }
 .ai-hub-case .case-visual-poc { max-width:780px; margin:1.25rem auto 1.75rem; }
+#case-sports-hub .case-visuals .case-visual-wide { grid-row:span 2; }
+#case-sports-hub .case-visuals .case-visual-poc { grid-column:2; max-width:none; margin:0; }
+@media(max-width:760px) { #case-sports-hub .case-visuals .case-visual-wide { grid-row:auto; } #case-sports-hub .case-visuals .case-visual-poc { grid-column:auto; max-width:560px; } }
 @media(max-width:760px) {
  .ai-hub-case .case-visuals { grid-template-columns:1fr; }
  .ai-hub-case .case-visual-onboarding { max-width:560px; }
@@ -750,6 +753,10 @@ section{padding:clamp(4.5rem,8vw,8rem) 0}section h2{max-width:12ch;font-size:cla
                             <img src="media/hub-onboarding.jpg" width="710" height="960" alt="Original onboarding prototype for selecting sports preferences" loading="lazy">
                             <figcaption>Onboarding e seleção de preferências · Onboarding and preference selection</figcaption>
                         </figure>
+                        <figure class="case-visual case-visual-poc">
+                            <img src="media/torcidometro-poc.jpg" width="1500" height="976" alt="Landing page e formulário da POC Torcidômetro, com seleção de time e campos de cadastro" loading="lazy">
+                            <figcaption>POC Torcidômetro: uma landing page e um formulário simples para testar a proposta.</figcaption>
+                        </figure>
                     </div>
                     <div class="case-copy">
                         <div class="case-copy-column" lang="pt-BR">
@@ -780,10 +787,6 @@ section{padding:clamp(4.5rem,8vw,8rem) 0}section h2{max-width:12ch;font-size:cla
                                 <li><strong>Dashboard:</strong> acompanhar indicadores e orientar decisões.</li>
                             </ol>
                             <p>A POC Torcidômetro ilustra a abordagem: cadastro com time, perfil e hábitos de aposta, seguido de um convite para o WhatsApp.</p>
-                            <figure class="case-visual case-visual-poc">
-                                <img src="media/torcidometro-poc.jpg" width="1500" height="976" alt="Landing page e formulário da POC Torcidômetro, com seleção de time e campos de cadastro" loading="lazy">
-                                <figcaption>POC Torcidômetro: uma landing page e um formulário simples para testar a proposta.</figcaption>
-                            </figure>
                             <h4>Indicadores de sucesso</h4>
                             <p><strong>Aquisição e dados</strong></p>
                             <ul>
